@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Privacy | Júlia Santos - Conteúdo Exclusivo</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: #0d0d0d;
+      color: #fff;
+      margin: 0;
+      padding: 0;
+      overflow-x: hidden;
+    }
+    header {
+      background: #000;
+      text-align: center;
+      padding: 25px 10px;
+    }
+    .logo {
+      font-size: 3.2em;
+      color: #ff2d95;
+      font-weight: bold;
+    }
+    .container {
+      max-width: 1100px;
+      margin: auto;
+      padding: 20px;
+    }
+    .section {
+      display: none;
+    }
+    .section.active {
+      display: block;
+    }
+    .hero img {
+      width: 100%;
+      max-height: 480px;
+      object-fit: cover;
+      filter: blur(7px);
+      border-radius: 12px;
+    }
+    .bio {
+      text-align: center;
+      margin: 25px 0;
+      font-size: 1.15em;
+      line-height: 1.6;
+    }
+    .plans {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 20px;
+      margin: 35px 0;
+    }
+    .plan {
+      background: #1a1a1a;
+      border: 2px solid #444;
+      border-radius: 16px;
+      padding: 22px;
+      width: 260px;
+      text-align: center;
+      position: relative;
+    }
+    .plan.popular::after {
+      content: "Mais Popular 🔥";
+      position: absolute;
+      top: -12px;
+      left: 50%;
+      transform: translateX(-50%);
+      background: #ff4500;
+      color: white;
+      padding: 6px 14px;
+      border-radius: 20px;
+      font-size: 0.85em;
+    }
+    .plan h3 { margin: 0; font-size: 1.3em; }
+    .plan .price { font-size: 2.4em; margin: 8px 0; color: #ff69b4; }
+    .plan button {
+      background: #ff2d95;
+      color: white;
+      border: none;
+      padding: 12px 35px;
+      font-size: 1em;
+      border-radius: 30px;
+      cursor: pointer;
+      width: 100%;
+      margin-top: 12px;
+      font-weight: bold;
+    }
+    /* Upsell */
+    .upsell-container {
+      display: flex;
+      gap: 25px;
+      flex-wrap: wrap;
+      justify-content: center;
+    }
+    .video-side {
+      flex: 2;
+      min-width: 480px;
+    }
+    .chat-side {
+      flex: 1;
+      min-width: 300px;
+      background: #111;
+      border-radius: 12px;
+      padding: 15px;
+      height: 70vh;
+      display: flex;
+      flex-direction: column;
+    }
+    .chat-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 10px;
+    }
+    .message {
+      background: #222;
+      padding: 10px 14px;
+      border-radius: 18px;
+      margin: 8px 0;
+      max-width: 85%;
+    }
+    video {
+      width: 100%;
+      border-radius: 12px;
+    }
+    button.big {
+      background: #ff4500;
+      color: white;
+      border: none;
+      padding: 16px 45px;
+      font-size: 1.3em;
+      border-radius: 50px;
+      cursor: pointer;
+      margin: 25px auto;
+      display: block;
+      width: 90%;
+      max-width: 380px;
+    }
+    /* Conteúdo liberado */
+    .content-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+      gap: 14px;
+      margin: 30px 0;
+    }
+    .item {
+      border-radius: 10px;
+      overflow: hidden;
+      background: #111;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.7);
+    }
+    .item img, .item video {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+    .item video {
+      height: 280px;
+      object-fit: cover;
+    }
+    h1, h2 {
+      text-align: center;
+      color: #ff69b4;
+    }
+    .intro {
+      text-align: center;
+      font-size: 1.2em;
+      margin: 15px 0 40px;
+    }
+    .testimonials, .faq {
+      margin: 40px 0;
+    }
+    .testimonial {
+      background: #222;
+      padding: 14px;
+      border-radius: 10px;
+      margin: 12px 0;
+    }
+    details {
+      background: #1f1f1f;
+      padding: 10px;
+      border-radius: 10px;
+      margin: 8px 0;
+    }
+    summary { cursor: pointer; font-weight: bold; }
+  </style>
+</head>
+<body>
+
+  <!-- Seção 1: Landing Principal -->
+  <div id="landing" class="section active">
+    <header>
+      <div class="logo">privátcy</div>
+      <h2>Júlia Santos - Conteúdo 100% Exclusivo</h2>
+    </header>
+
+    <div class="container">
+      <div class="hero">
+        <img src="https://via.placeholder.com/1000x600/111/333?text=Teaser+Foto+Blur+J%C3%BAlia" alt="Teaser">
+      </div>
+
+      <div class="bio">
+        Oi amor! Me chama de Ju 😈<br>
+        Tenho 20 aninhos, peitinho médio e <strong>BUNDA GRANDE GOSTOSA</strong> do Instagram!<br>
+        Conteúdo sem censura, lives diárias, mimos no chat e chamadas exclusivas 🔥<br>
+        Assina agora e vem curtir comigo!
+      </div>
+
+      <h2 style="color:#ff69b4;">Escolha seu Plano</h2>
+      <div class="plans">
+        <div class="plan popular">
+          <h3>12 Meses</h3>
+          <div class="price">R$ 19,90</div>
+          <p>+ Lives diárias</p>
+          <button onclick="showSection('upsell')">Assinar Agora</button>
+        </div>
+        <div class="plan">
+          <h3>Vitalício</h3>
+          <div class="price">R$ 29,90</div>
+          <p>Economia total</p>
+          <button onclick="showSection('upsell')">Assinar Agora</button>
+        </div>
+        <div class="plan popular">
+          <h3>VIP + 2 Chamadas</h3>
+          <div class="price">R$ 49,90</div>
+          <p>Melhor oferta</p>
+          <button onclick="showSection('upsell')">Assinar Agora</button>
+        </div>
+      </div>
+
+      <div class="testimonials">
+        <h2>O que estão falando...</h2>
+        <div class="testimonial">"Conteúdo insano, Ju é perfeita!" – João, 28</div>
+        <div class="testimonial">"Bunda dos sonhos, recomendo demais!" – Pedro</div>
+        <div class="testimonial">"Chat e mimos valem cada centavo!" – Lucas</div>
+      </div>
+
+      <div class="faq">
+        <h2>Perguntas Frequentes</h2>
+        **Summary:**
+O conteúdo é explícito?<p>Sim, 100% sem censura!</p>
+        **Summary:**
+Pagamento é seguro?<p>Sim, via Pix, discreto.</p>
+      </div>
+    </div>
+  </div>
+
+  <!-- Seção 2: Upsell (vídeo + chat fake) -->
+  <div id="upsell" class="section">
+    <header>
+      <div class="logo">privátcy</div>
+      <h2>Upsell Especial: Chamadas Exclusivas com a Ju!</h2>
+    </header>
+
+    <div class="container">
+      <div class="upsell-container">
+        <div class="video-side">
+          <video controls autoplay loop muted>
+            <source src="https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_1mb.mp4" type="video/mp4">
+            Seu navegador não suporta vídeo.
+          </video>
+          <p style="text-align:center; margin:15px 0; font-size:1.1em;">
+            Vídeo teaser longo da Ju gemendo e te chamando... 🔥<br>
+            Aceite agora e libere tudo + 2 chamadas exclusivas!
+          </p>
+          <button class="big" onclick="showSection('conteudo')">QUERO LIBERAR TUDO AGORA</button>
+        </div>
+
+        <div class="chat-side">
+          <h3>Chat ao vivo (fãs curtindo)</h3>
+          <div class="chat-messages" id="chat"></div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Seção 3: Conteúdo liberado -->
+  <div id="conteudo" class="section">
+    <header>
+      <div class="logo">privátcy</div>
+      <h2>Área VIP – Júlia Santos</h2>
+    </header>
+
+    <div class="container">
+      <p class="intro">Bem-vindo! Tudo liberado pra você curtir 🔥</p>
+
+      <h2>Fotos Exclusivas</h2>
+      <div class="content-grid">
+        <div class="item"><img src="https://via.placeholder.com/300x450/222/fff?text=Foto+1" alt="Foto 1"></div>
+        <div class="item"><img src="https://via.placeholder.com/300x450/222/fff?text=Foto+2+bunda" alt="Foto 2"></div>
+        <div class="item"><img src="https://via.placeholder.com/300x450/222/fff?text=Foto+3" alt="Foto 3"></div>
+        <div class="item"><img src="https://via.placeholder.com/300x450/222/fff?text=Foto+4" alt="Foto 4"></div>
+      </div>
+
+      <h2>Vídeos Safados</h2>
+      <div class="content-grid">
+        <div class="item">
+          <video controls>
+            <source src="https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_5mb.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div class="item">
+          <video controls>
+            <source src="https://sample-videos.com/video123/mp4/720/big_buck_bunny_720p_5mb.mp4" type="video/mp4">
+          </video>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    function showSection(sectionId) {
+      document.querySelectorAll('.section').forEach(sec => sec.classList.remove('active'));
+      document.getElementById(sectionId).classList.add('active');
+      window.scrollTo(0, 0);
+    }
+
+    // Chat fake no upsell
+    const mensagens = [
+      "Caralho Ju que bunda gostosa 🔥🔥",
+      "Novinha perfeita, tô louco aqui 😩",
+      "Muito linda, manda mais pra mim!",
+      "Que delícia, assinei na hora!",
+      "Gostosa do caralho, merece tudo",
+      "Bunda gigante, apaixonado 😍",
+      "Continua safadinha, te amo",
+      "Melhor conteúdo, vale cada centavo",
+      "Ju quando libera chamada comigo? 🔥"
+    ];
+
+    const chat = document.getElementById('chat');
+    let indice = 0;
+
+    function addMsg() {
+      if (indice >= mensagens.length) indice = 0;
+      const div = document.createElement('div');
+      div.className = 'message';
+      div.textContent = mensagens[indice];
+      chat.appendChild(div);
+      chat.scrollTop = chat.scrollHeight;
+      indice++;
+    }
+
+    if (chat) {
+      setInterval(addMsg, 3000 + Math.random() * 3000); // 3–6 segundos
+      addMsg(); // primeira mensagem
+    }
+  </script>
+
+</body>
+</html>
